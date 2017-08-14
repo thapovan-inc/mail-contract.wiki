@@ -1,9 +1,9 @@
 Welcome to the mail-contract wiki!
 
-#Services
+# Services
 1. SimpleMailService
 
-#Objects and Enums
+# Objects and Enums
 * SimpleMailRequest
 * Response
 * MimeType
