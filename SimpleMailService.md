@@ -1,6 +1,6 @@
 A simple request/response model to send mail to a recipent.
 
-Defined 1 method called `sendMail` which can be invoked to synchronously or asynchronously send an email to the recipient.
+Defines 1 method called `sendMail` which can be invoked to synchronously or asynchronously send an email to the recipient.
 
     service SimpleMailService {
        rpc sendMail (SimpleMailRequest) returns (Response);
